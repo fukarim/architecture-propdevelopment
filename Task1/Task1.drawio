@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="rEBjquvSvK2GJ7Cc9yp4">
+    <mxGraphModel dx="2066" dy="1187" grid="1" gridSize="10" guides="0" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-86" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=default;strokeColor=light-dark(#1A1A1A,#FFFFFF);fontStyle=1;fontSize=18;" value="Безопасность данных" vertex="1">
+          <mxGeometry height="70" width="300" x="930" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-87" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#D5E8D4,#1A1A1A);strokeColor=light-dark(#82B366,#FFFFFF);fontStyle=1;" value="Публичные данные" vertex="1">
+          <mxGeometry height="60" width="220" x="210" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-88" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#FFF2CC,#1A1A1A);strokeColor=light-dark(#D6B656,#FFFFFF);fontStyle=1;" value="Внутренние данные" vertex="1">
+          <mxGeometry height="60" width="220" x="660" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-89" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#F8CECC,#1A1A1A);strokeColor=light-dark(#D6B656,#FFFFFF);fontStyle=1;" value="Конфиденциальные данные" vertex="1">
+          <mxGeometry height="60" width="240" x="1090" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-90" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#E1D5E7,#1A1A1A);strokeColor=light-dark(#D6B656,#FFFFFF);fontStyle=1;" value="Секретные данные" vertex="1">
+          <mxGeometry height="60" width="220" x="1570" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-91" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-86" style="endArrow=block;html=1;rounded=1;" target="zDr3kwvXQpaKJi_UxibR-87">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-92" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-86" style="endArrow=block;html=1;rounded=1;" target="zDr3kwvXQpaKJi_UxibR-88">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-93" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-86" style="endArrow=block;html=1;rounded=1;" target="zDr3kwvXQpaKJi_UxibR-89">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-94" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-86" style="endArrow=block;html=1;rounded=1;" target="zDr3kwvXQpaKJi_UxibR-90">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-95" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#1A1A1A,#1A1A1A);strokeColor=light-dark(#82B366,#FFFFFF);align=left;spacingLeft=8;" value="Данные:&lt;br&gt;• витрина продаж&lt;br&gt;• публичные описания объектов&lt;br&gt;• маркетинговые материалы&lt;br&gt;• общая информация о ЖК и сервисах" vertex="1">
+          <mxGeometry height="130" width="340" x="180" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-96" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#1A1A1A,#1A1A1A);strokeColor=light-dark(#82B366,#FFFFFF);align=left;spacingLeft=8;fontStyle=0;" value="Риск: искажение / некачественные данные&lt;br&gt;Оценка: значительный" vertex="1">
+          <mxGeometry height="90" width="340" x="160" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-97" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#F5FFF5,#1A1A1A);strokeColor=light-dark(#82B366,#FFFFFF);align=left;spacingLeft=8;" value="Почему так:&lt;br&gt;ошибки в ценах, характеристиках или доступности объектов вводят клиентов в заблуждение, снижают доверие и влияют на продажи." vertex="1">
+          <mxGeometry height="110" width="340" x="140" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-98" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-87" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#82B366,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-95">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-99" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-95" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#82B366,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-96">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-100" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-96" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#82B366,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-97">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-101" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFAF0,#1A1A1A);strokeColor=light-dark(#D6B656,#FFFFFF);align=left;spacingLeft=8;" value="Данные:&lt;br&gt;• внутренние инструкции и регламенты&lt;br&gt;• служебная переписка&lt;br&gt;• эксплуатационные отчёты&lt;br&gt;• техническая документация&lt;br&gt;• схемы интеграций и процессов" vertex="1">
+          <mxGeometry height="150" width="340" x="590" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-102" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFAF0,#1A1A1A);strokeColor=light-dark(#D6B656,#FFFFFF);align=left;spacingLeft=8;fontStyle=0;" value="Риск: некачественные данные&lt;br&gt;Оценка: критический" vertex="1">
+          <mxGeometry height="90" width="340" x="600" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-103" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFAF0,#1A1A1A);strokeColor=light-dark(#D6B656,#FFFFFF);align=left;spacingLeft=8;" value="Почему так:&lt;br&gt;в компании нарушена передача информации между командами, специалисту по ИБ сообщают не все изменения, поэтому внутренние сведения быстро становятся неполными, противоречивыми и опасными для эксплуатации." vertex="1">
+          <mxGeometry height="140" width="340" x="600" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-104" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-88" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#D6B656,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-101">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-105" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-101" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#D6B656,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-102">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-106" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-102" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#D6B656,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-103">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-107" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#FFF5F5,#1A1A1A);strokeColor=light-dark(#D6B656,#FFFFFF);align=left;spacingLeft=8;" value="Данные:&lt;br&gt;• персональные данные клиентов и собственников&lt;br&gt;• CRM-данные&lt;br&gt;• данные онлайн-сделок&lt;br&gt;• история ремонтов и обращения&lt;br&gt;• данные о недвижимости для внутреннего использования&lt;br&gt;• BI- и отчётные данные с персональными сведениями" vertex="1">
+          <mxGeometry height="170" width="360" x="1040" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-108" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#FFF5F5,#1A1A1A);strokeColor=light-dark(#D6B656,#FFFFFF);align=left;spacingLeft=8;fontStyle=0;" value="Риск: утечка данных&lt;br&gt;Оценка: критический" vertex="1">
+          <mxGeometry height="90" width="360" x="1060" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-109" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#FFF5F5,#1A1A1A);strokeColor=light-dark(#D6B656,#FFFFFF);align=left;spacingLeft=8;" value="Почему так:&lt;br&gt;компания уже фиксирует случаи, когда в личном кабинете отображаются данные другого клиента. Кроме того, партнёрские API передают персональные данные без единых политик безопасности и с избыточными правами доступа." vertex="1">
+          <mxGeometry height="150" width="360" x="1050" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-110" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-89" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#D6B656,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-107">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-111" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-107" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#D6B656,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-108">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-112" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-108" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#D6B656,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-109">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-113" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#FAF5FF,#1A1A1A);strokeColor=light-dark(#9673A6,#FFFFFF);align=left;spacingLeft=8;" value="Данные:&lt;br&gt;• платёжные данные ЖКУ&lt;br&gt;• пароли, токены, API-ключи, сертификаты&lt;br&gt;• данные управления устройствами «умного дома» и замком квартиры&lt;br&gt;• данные финансового учёта&lt;br&gt;• резервные копии с полным набором чувствительных данных" vertex="1">
+          <mxGeometry height="170" width="340" x="1570" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-114" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#FAF5FF,#1A1A1A);strokeColor=light-dark(#9673A6,#FFFFFF);align=left;spacingLeft=8;fontStyle=0;" value="Риск: утечка / искажение данных&lt;br&gt;Оценка: критический" vertex="1">
+          <mxGeometry height="90" width="340" x="1630" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-115" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=light-dark(#FAF5FF,#1A1A1A);strokeColor=light-dark(#9673A6,#FFFFFF);align=left;spacingLeft=8;" value="Почему так:&lt;br&gt;компрометация таких данных может привести к финансовому ущербу, нарушению законодательства, захвату доступа к системам и даже к несанкционированному управлению критичными функциями «умного дома»." vertex="1">
+          <mxGeometry height="140" width="340" x="1620" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-116" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-90" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#D6B656,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-113">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-117" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-113" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#9673A6,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-114">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zDr3kwvXQpaKJi_UxibR-118" edge="1" parent="1" source="zDr3kwvXQpaKJi_UxibR-114" style="endArrow=block;html=1;rounded=1;strokeColor=light-dark(#9673A6,#FFFFFF);" target="zDr3kwvXQpaKJi_UxibR-115">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
